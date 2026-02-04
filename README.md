@@ -1,13 +1,13 @@
 <p align="center">
   <img alt="🧝_♂️Master_of_Renaissance" src="https://user-images.githubusercontent.com/62103572/182853946-59f2b6f0-6023-4cf4-a3fc-8db3c3218912.png">
-  <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/y/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game">
-  <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game">
-  <img alt="GitHub code size" src="https://img.shields.io/github/languages/code-size/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game">
-  <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game">
-  <img alt="GitHub follow" src="https://img.shields.io/github/followers/EliaFantini?label=Follow">
-  <img alt="GitHub fork" src="https://img.shields.io/github/forks/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game?label=Fork">
-  <img alt="GitHub watchers" src="https://img.shields.io/github/watchers/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game?abel=Watch">
-  <img alt="GitHub star" src="https://img.shields.io/github/stars/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game?style=social">
+  <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/y/lovabhle821/master-renaissance-multiplayer-game">
+  <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lovabhle821/master-renaissance-multiplayer-game">
+  <img alt="GitHub code size" src="https://img.shields.io/github/languages/code-size/lovabhle821/master-renaissance-multiplayer-game">
+  <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/lovabhle821/master-renaissance-multiplayer-game">
+  <img alt="GitHub follow" src="https://img.shields.io/github/followers/lovabhle821?label=Follow">
+  <img alt="GitHub fork" src="https://img.shields.io/github/forks/lovabhle821/master-renaissance-multiplayer-game?label=Fork">
+  <img alt="GitHub watchers" src="https://img.shields.io/github/watchers/lovabhle821/master-renaissance-multiplayer-game?abel=Watch">
+  <img alt="GitHub star" src="https://img.shields.io/github/stars/lovabhle821/master-renaissance-multiplayer-game?style=social">
 </p>
 
 Master of Renaissance is an online multiplayer board game coded in java, playable both on a javaFX GUI or on CLI. 
@@ -34,7 +34,7 @@ Main functionalities:
 
 
 ## Authors
-- [Elia Fantini](https://www.github.com/EliaFantini)
+- [Elia Fantini](https://www.github.com/lovabhle821)
 - [Raffaele Berzoini](https://github.com/RaffaeleBerzoini)
 - [Elisabetta Fedele](https://github.com/elisabettafedele)
 ## Gameplay
@@ -69,7 +69,7 @@ https://user-images.githubusercontent.com/62103572/182883994-5d008b6a-d6a9-4bee-
     - This command sets the Client on Graphical User Interface (GUI) mode, but it can be followed by **-cli** if the Command Line Interface (CLI) is preferred.
     - The Server's IP and port to connect to can be specified during the execution.
 ## How to play
-Click [here](https://github.com/EliaFantini/Master-of-Renaissance-A-java-online-multiplayer-board-game/files/9261036/Masters-of-Renaissance_rules.pdf) to download the pdf with the rules of the game.
+Click [here](https://github.com/lovabhle821/master-renaissance-multiplayer-game/files/9261036/Masters-of-Renaissance_rules.pdf) to download the pdf with the rules of the game.
 
 
 
@@ -93,7 +93,7 @@ Click [here](https://github.com/EliaFantini/Master-of-Renaissance-A-java-online-
 ## 🛠 Skills
 Java, CSS, JavaFX, UML, JSON. Complex class structure with UML, advanced Java implentation of internet communication Client-to-Server and Server-to-Client. Game design for a practival and visually pleasing experience of the board game. Handling of server problems and features such as discconections, multiple games and match persistency.
 ## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://eliafantini.github.io/Portfolio/)
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://lovabhle821.github.io/Portfolio/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-elia-fantini/)
 
 ## License
